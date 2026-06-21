@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/match", "destination": "/api/match" },
+    { "source": "/group", "destination": "/api/group" },
+    { "source": "/groups", "destination": "/api/groups" },
+    { "source": "/r32", "destination": "/api/r32" },
+    { "source": "/countdown", "destination": "/api/countdown" },
+    { "source": "/team", "destination": "/api/team" },
+    { "source": "/stats", "destination": "/api/stats" },
+    { "source": "/scorers", "destination": "/api/scorers" },
+    { "source": "/bracket", "destination": "/api/bracket" },
+    { "source": "/today", "destination": "/api/today" },
+    { "source": "/teams", "destination": "/api/teams" }
+  ]
+}
